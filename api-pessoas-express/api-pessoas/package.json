@@ -1,0 +1,27 @@
+{
+  "name": "api-pessoas-express",
+  "version": "1.0.0",
+  "description": "API REST de gerenciamento de pessoas com Express.js e JSON Server",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "json-server": "json-server --watch db.json --port 3001"
+  },
+  "keywords": [
+    "express",
+    "json-server",
+    "crud",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "json-server": "^1.0.0-beta.15",
+    "nodemon": "^3.1.4"
+  }
+}
